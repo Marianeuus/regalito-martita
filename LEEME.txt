@@ -1,0 +1,10 @@
+Pon aquí tus fotos y vídeos y usa estos nombres (o cámbialos en script.js):
+
+  foto1.jpg   -> sobre "Nosotras"
+  sirio.jpg   -> sobre de Sirio
+  video1.mp4  -> sobre "Un mensaje para ti"
+
+Consejos:
+- Fotos: JPG, mejor de menos de 1 MB cada una (en el móvil se cargan antes).
+- Vídeos: MP4 corto. Si pesa mucho, súbelo a YouTube como "no listado" y
+  pon el enlace en "src" en vez de la ruta.
