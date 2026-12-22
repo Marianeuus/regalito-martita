@@ -3,12 +3,12 @@ document.documentElement.classList.add("js");
    1) PERSONALIZA AQUÍ  (solo tienes que tocar esta parte)
    ===================================================================== */
 const CONFIG = {
-  nombre: "TU AMIGA",                 // Su nombre o apodo
-  tuNombre: "TU NOMBRE",              // Con lo que firmas
-  titulo: "Siete sobres para ti, TU AMIGA",
+  nombre: "martiita",                 // Su nombre o apodo
+  tuNombre: "marine",              // Con lo que firmas
+  titulo: "Siete sobres para ti, martiita",  // Título de la página
   intro: "Del 25 al 31 de diciembre, un regalo cada día. Cada uno se abre solo cuando llega su fecha, así que no hay prisa ni trampas.",
   clave: "",                          // Déjalo vacío ("") para no pedir clave
-  pista: "Una cosa que solo sabemos nosotras.",
+  pista: "Una tonteria hecha con cariño.",
   hoy: ""                             // SOLO PARA PROBAR: "2026-12-27" simula esa fecha. Déjalo vacío ("") al entregarlo
 };
 
