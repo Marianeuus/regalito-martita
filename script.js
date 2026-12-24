@@ -9,7 +9,7 @@ const CONFIG = {
   intro: "Del 25 al 31 de diciembre, un regalo cada día. Cada uno se abre solo cuando llega su fecha, así que no hay prisa ni trampas.",
   clave: "",                          // Déjalo vacío ("") para no pedir clave
   pista: "Una tonteria hecha con cariño.",
-  hoy: "2026-12-31"                             // SOLO PARA PROBAR: "2026-12-27" simula esa fecha. Déjalo vacío ("") al entregarlo
+  hoy: ""                             // SOLO PARA PROBAR: "2026-12-27" simula esa fecha. Déjalo vacío ("") al entregarlo
 };
 
 /* Un sobre por día. El orden de la lista es el orden en la pared.
