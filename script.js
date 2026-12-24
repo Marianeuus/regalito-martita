@@ -27,7 +27,7 @@ const REGALOS = [
   },
   {
     tipo: "foto", color: "lila", etiqueta: "26 de diciembre", desbloqueo: "2026-12-26", sello: "🐾",
-    src: "media/sirio.jpg", pie: "Siriete y Sky siguen sin conocerse pero seguro que se llevarian genial."
+    src: "media/WhatsApp Image 2026-12-24 at 15.59.36.mp4", pie: "Siriete y Sky siguen sin conocerse pero seguro que se llevarian genial."
   },
   {
     tipo: "frase", color: "turquesa", etiqueta: "27 de diciembre", desbloqueo: "2026-12-27",
@@ -36,8 +36,8 @@ const REGALOS = [
   },
   {
     tipo: "video", color: "mantequilla", etiqueta: "28 de diciembre", desbloqueo: "2026-12-28",
-    src: "media/video1.mp4",   // o un enlace de YouTube: "https://www.youtube.com/watch?v=XXXXXXXXXXX"
-    titulo: "Un mensaje para ti",
+    src: "media/WhatsApp Video 2026-12-24 at 15.44.26.mp4",   // o un enlace de YouTube: "https://www.youtube.com/watch?v=XXXXXXXXXXX"
+    titulo: "Me sigue encantando verlo",
     pie: "Dale al play."
   },
   {
@@ -48,7 +48,7 @@ const REGALOS = [
   },
   {
     tipo: "foto", color: "melocoton", etiqueta: "30 de diciembre", desbloqueo: "2026-12-30",
-    src: "media/foto1.jpg", titulo: "Nosotras", pie: "Escribe aquí dónde y cuándo fue."
+    src: "media/WhatsApp Image 2026-12-24 at 15.49.38.jpeg", titulo: "Nosotras", pie: "Un dia cualquiera con el mismo plan de siempre."
   },
   {
     tipo: "carta", color: "lila", etiqueta: "31 de diciembre", desbloqueo: "2026-12-31",
