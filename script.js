@@ -9,7 +9,7 @@ const CONFIG = {
   intro: "Del 25 al 31 de diciembre, un regalo cada día. Cada uno se abre solo cuando llega su fecha, así que no hay prisa ni trampas.",
   clave: "",                          // Déjalo vacío ("") para no pedir clave
   pista: "Una tonteria hecha con cariño.",
-  hoy: ""                             // SOLO PARA PROBAR: "2026-12-27" simula esa fecha. Déjalo vacío ("") al entregarlo
+  hoy: "2026-12-31"                             // SOLO PARA PROBAR: "2026-12-27" simula esa fecha. Déjalo vacío ("") al entregarlo
 };
 
 /* Un sobre por día. El orden de la lista es el orden en la pared.
@@ -27,7 +27,7 @@ const REGALOS = [
   },
   {
     tipo: "foto", color: "lila", etiqueta: "26 de diciembre", desbloqueo: "2026-12-26", sello: "🐾",
-    src: "media/WhatsApp Image 2026-12-24 at 15.59.36.mp4", pie: "Siriete y Sky siguen sin conocerse pero seguro que se llevarian genial."
+    src: "media/WhatsApp Image 2026-12-24 at 15.59.36.jpeg", pie: "Siriete y Sky siguen sin conocerse pero seguro que se llevarian genial."
   },
   {
     tipo: "frase", color: "turquesa", etiqueta: "27 de diciembre", desbloqueo: "2026-12-27",
